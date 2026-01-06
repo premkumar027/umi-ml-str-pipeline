@@ -1,0 +1,17 @@
+# Python / venv
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Big/raw data (do not commit)
+data/raw/
+data/derived/
+
+# Re-include only small derived outputs you want tracked
+!data/derived/qc/
+!data/derived/qc/*.txt
+!data/derived/str_loci.csv
+
+# Optional: figures can be regenerated
+report/figures/
